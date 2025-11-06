@@ -1,0 +1,54 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: #0f172a;
+  background: #f8fafc;
+}
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.h1 {
+  font-size: 24px;
+  margin: 0 0 8px 0;
+}
+.sub {
+  color: #475569;
+  margin-bottom: 24px;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin: 12px 0 20px;
+}
+label { font-size: 14px; color: #334155; }
+input, select {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: white;
+}
+button {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #0ea5e9;
+  background: #0ea5e9;
+  color: white;
+  cursor: pointer;
+}
+button[disabled] { opacity: .6; cursor: not-allowed; }
+.canvasWrap { position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 6px 24px rgba(2,6,23,.08); }
+.footer { color: #64748b; font-size: 12px; margin-top: 16px; }
+.link { color: #0ea5e9; text-decoration: none; }
+.badge { display:inline-flex; align-items:center; gap:6px; padding:6px 10px; background:#ecfeff; color:#0369a1; border:1px solid #a5f3fc; border-radius:999px; font-size:12px; }
